@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="100%" role="img" aria-labelledby="title desc">
+  <title id="title">鸿雁日记 — 本地离线的 Windows 日记本</title>
+  <desc id="desc">左侧为项目名称与一句话说明，右侧为应用编辑页的示意图：日期、正文与表格。</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F7F9FD"/>
+      <stop offset="1" stop-color="#EFF4FB"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2F6FEB"/>
+      <stop offset="1" stop-color="#5B92F5"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="380" fill="url(#bg)"/>
+  <circle cx="1105" cy="30" r="230" fill="#2F6FEB" opacity="0.06"/>
+  <circle cx="60" cy="360" r="180" fill="#3C8F7B" opacity="0.05"/>
+
+  <!-- 左侧：身份与承诺 -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+    <text x="72" y="86" font-size="19" letter-spacing="3" fill="#6B7789">WINDOWS · 本地离线</text>
+
+    <text x="72" y="168" font-size="72" font-weight="700" fill="#121A26" letter-spacing="1">鸿雁日记</text>
+
+    <text x="72" y="216" font-size="25" fill="#46536A">日记、表格、密码锁，都放在这台电脑里。</text>
+
+    <g font-size="18" fill="#5A6779">
+      <rect x="72" y="246" width="150" height="34" rx="17" fill="#FFFFFF" stroke="#DCE4F0"/>
+      <text x="147" y="269" text-anchor="middle">不联网 · 不上传</text>
+
+      <rect x="234" y="246" width="128" height="34" rx="17" fill="#FFFFFF" stroke="#DCE4F0"/>
+      <text x="298" y="269" text-anchor="middle">SQLite 本地库</text>
+
+      <rect x="374" y="246" width="184" height="34" rx="17" fill="#FFFFFF" stroke="#DCE4F0"/>
+      <text x="466" y="269" text-anchor="middle">WinUI 3 · .NET 8</text>
+    </g>
+
+    <rect x="72" y="312" width="64" height="5" rx="2.5" fill="url(#accent)"/>
+    <text x="148" y="320" font-size="18" fill="#8B96A8">Windows 10 / 11 · 单机 · 免登录</text>
+  </g>
+
+  <!-- 右侧：应用窗口示意 -->
+  <g transform="translate(622,46)">
+    <rect x="8" y="12" width="496" height="286" rx="18" fill="#1B2430" opacity="0.06"/>
+    <rect x="0" y="0" width="496" height="286" rx="18" fill="#FFFFFF" stroke="#DCE4F0"/>
+
+    <!-- 标题栏 -->
+    <path d="M0 18a18 18 0 0 1 18-18h460a18 18 0 0 1 18 18v22H0z" fill="#F7F9FD"/>
+    <line x1="0" y1="40" x2="496" y2="40" stroke="#E6ECF6"/>
+    <g fill="#C9D3E2">
+      <circle cx="22" cy="20" r="4"/>
+      <circle cx="36" cy="20" r="4"/>
+      <circle cx="50" cy="20" r="4"/>
+    </g>
+    <text x="68" y="26" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="15" fill="#7C889B">鸿雁日记 · 今日</text>
+
+    <!-- 日期行 -->
+    <g font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif">
+      <text x="26" y="76" font-size="24" font-weight="600" fill="#121A26">11 月 27 日 · 星期五</text>
+      <rect x="252" y="58" width="66" height="26" rx="13" fill="#E7EFFE"/>
+      <text x="285" y="76" font-size="14" fill="#2F6FEB" text-anchor="middle">期待</text>
+      <rect x="326" y="58" width="58" height="26" rx="13" fill="#FBF3DC"/>
+      <text x="355" y="76" font-size="14" fill="#9A7420" text-anchor="middle">晴</text>
+      <text x="462" y="76" font-size="14" fill="#8B96A8" text-anchor="end">73 字</text>
+
+      <!-- 正文示意 -->
+      <text x="26" y="112" font-size="17" fill="#2B3648">早上花了半小时，把旧日记搬回本地。</text>
+      <text x="26" y="138" font-size="17" fill="#2B3648">所有内容都存在这台电脑里。</text>
+      <rect x="26" y="152" width="392" height="9" rx="4.5" fill="#E9EEF7"/>
+      <rect x="26" y="170" width="330" height="9" rx="4.5" fill="#E9EEF7"/>
+
+      <!-- 表格示意 -->
+      <g>
+        <rect x="26" y="196" width="392" height="66" rx="8" fill="#FBFCFE" stroke="#E2E9F4"/>
+        <line x1="26" y1="218" x2="418" y2="218" stroke="#E2E9F4"/>
+        <line x1="26" y1="240" x2="418" y2="240" stroke="#E2E9F4"/>
+        <line x1="186" y1="196" x2="186" y2="262" stroke="#E2E9F4"/>
+        <line x1="306" y1="196" x2="306" y2="262" stroke="#E2E9F4"/>
+
+        <rect x="26" y="196" width="392" height="22" fill="#E7EFFE" opacity="0.75"/>
+        <text x="38" y="212" font-size="14" fill="#2F6FEB" font-weight="600">项目</text>
+        <text x="198" y="212" font-size="14" fill="#2F6FEB" font-weight="600">金额</text>
+        <text x="318" y="212" font-size="14" fill="#2F6FEB" font-weight="600">备注</text>
+
+        <text x="38" y="234" font-size="14" fill="#3A4658">房租</text>
+        <text x="198" y="234" font-size="14" fill="#3A4658">3200</text>
+        <text x="318" y="234" font-size="14" fill="#3A4658">月付</text>
+
+        <text x="38" y="256" font-size="14" fill="#3A4658" font-weight="600">合计</text>
+        <text x="198" y="256" font-size="14" fill="#2F6FEB" font-weight="600">3667</text>
+      </g>
+    </g>
+  </g>
+</svg>
